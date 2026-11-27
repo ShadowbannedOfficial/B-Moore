@@ -3,7 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>B. Moore</title>
+<!-- GSC: paste Brian's google-site-verification meta here, or verify the domain with a DNS TXT record instead. Do not invent a code. -->
+<title>B. Moore — Dallas Photographer & Director</title>
+<meta name="description" content="B. Moore is a Dallas-Fort Worth photographer, director, and artist. Fine art photography, film and commercial direction, and the GLAMNOIR collection.">
+<link rel="canonical" href="https://bmoore-creative.com/">
+<meta property="og:title" content="B. Moore — Dallas Photographer & Director">
+<meta property="og:description" content="B. Moore is a Dallas-Fort Worth photographer, director, and artist. Fine art photography, film and commercial direction, and the GLAMNOIR collection.">
+<meta property="og:url" content="https://bmoore-creative.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="B. Moore">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://bmoore-creative.com/img/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="B. Moore — Dallas Photographer & Director">
+<meta name="twitter:description" content="B. Moore is a Dallas-Fort Worth photographer, director, and artist. Fine art photography, film and commercial direction, and the GLAMNOIR collection.">
+<meta name="twitter:image" content="https://bmoore-creative.com/img/og/home.jpg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://bmoore-creative.com/#website",
+      "url": "https://bmoore-creative.com/",
+      "name": "B. Moore",
+      "alternateName": "B.MOORE",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://bmoore-creative.com/#bmoore"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://bmoore-creative.com/#bmoore",
+      "name": "B. Moore",
+      "alternateName": "Brian Moore",
+      "url": "https://bmoore-creative.com/",
+      "image": "https://bmoore-creative.com/img/about/about-stairs.jpg",
+      "jobTitle": "Photographer, filmmaker, and clothing designer",
+      "description": "Dallas-based photographer, filmmaker, and clothing designer.",
+      "email": "mailto:brian@bmoore-creative.com",
+      "sameAs": [
+        "https://sleepertalent.com",
+        "https://shadowbannedofficial.com"
+      ],
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Sleeper Talent",
+        "url": "https://sleepertalent.com"
+      },
+      "worksFor": {
+        "@id": "https://bmoore-creative.com/#studio"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://bmoore-creative.com/#studio",
+      "name": "B. Moore",
+      "url": "https://bmoore-creative.com/",
+      "image": "https://bmoore-creative.com/img/about/about-stairs.jpg",
+      "email": "mailto:brian@bmoore-creative.com",
+      "founder": {
+        "@id": "https://bmoore-creative.com/#bmoore"
+      },
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "Dallas-Fort Worth"
+        },
+        {
+          "@type": "State",
+          "name": "Texas"
+        }
+      ],
+      "serviceType": [
+        "Photography",
+        "Fine art photography",
+        "Film direction",
+        "Commercial video production"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://bmoore-creative.com/#webpage",
+      "url": "https://bmoore-creative.com/",
+      "name": "B. Moore — Dallas Photographer & Director",
+      "description": "B. Moore is a Dallas-Fort Worth photographer, director, and artist. Fine art photography, film and commercial direction, and the GLAMNOIR collection.",
+      "isPartOf": {
+        "@id": "https://bmoore-creative.com/#website"
+      },
+      "about": {
+        "@id": "https://bmoore-creative.com/#bmoore"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://bmoore-creative.com/img/og/home.jpg"
+      }
+    }
+  ]
+}
+</script>
 <link rel="stylesheet" href="css/site.css">
 <style>
 body{background:#000;}.landing{height:100vh;height:100svh;}
@@ -29,7 +133,8 @@ body{background:#000;}.landing{height:100vh;height:100svh;}
   </nav>
 </header>
 <main>
-  <section class="bleed screen landing" aria-label="Director reel">
+  <h1 class="sr">B. Moore, Dallas-based photographer, filmmaker, and clothing designer</h1>
+  <section class="bleed screen landing" aria-label="Motion: city footage at dusk and night">
     <video id="home-reel" data-bg muted autoplay loop playsinline preload="none" aria-label="Motion: city footage at dusk and night"></video>
     <script>
     (function(){
@@ -49,7 +154,7 @@ body{background:#000;}.landing{height:100vh;height:100svh;}
         v.playsInline = true;
         v.setAttribute("muted", "");
         v.setAttribute("playsinline", "");
-        v.preload = "auto";
+        v.preload = "metadata";
         v.setAttribute("data-choice", src);
         v.src = src;
         var play = v.play();

@@ -26,6 +26,8 @@ var FRAMES = [
     var t = document.createElement("img");
     t.src = f.thumb;
     t.alt = "";
+    t.loading = "lazy";
+    t.decoding = "async";
     b.appendChild(t);
     b.addEventListener("click", function(){ show(n, true); });
     strip.appendChild(b);
