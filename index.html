@@ -50,13 +50,19 @@
       "email": "mailto:brian@bmoore-creative.com",
       "sameAs": [
         "https://sleepertalent.com",
-        "https://shadowbannedofficial.com"
+        "https://shadowbannedofficial.com",
+        "https://www.gallerydefi.io/pages/artists/b-moore-creative"
       ],
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Sleeper Talent",
-        "url": "https://sleepertalent.com"
-      },
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Sleeper Talent",
+          "url": "https://sleepertalent.com"
+        },
+        {
+          "@id": "https://www.gallerydefi.io/#gallery"
+        }
+      ],
       "worksFor": {
         "@id": "https://bmoore-creative.com/#studio"
       }
@@ -109,6 +115,25 @@
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://bmoore-creative.com/img/og/home.jpg"
+      }
+    },
+    {
+      "@type": "ArtGallery",
+      "@id": "https://www.gallerydefi.io/#gallery",
+      "name": "Gallery Defi",
+      "url": "https://www.gallerydefi.io/",
+      "sameAs": "https://www.gallerydefi.io/pages/artists/b-moore-creative"
+    },
+    {
+      "@type": "ExhibitionEvent",
+      "@id": "https://bmoore-creative.com/gallery.html#exhibition",
+      "name": "GLAMNOIR on view at Gallery Defi",
+      "url": "https://www.gallerydefi.io/pages/artists/b-moore-creative",
+      "about": {
+        "@id": "https://bmoore-creative.com/#bmoore"
+      },
+      "location": {
+        "@id": "https://www.gallerydefi.io/#gallery"
       }
     }
   ]

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>B. Moore — GLAMNOIR Gallery Art, Dallas</title>
-<meta name="description" content="The GLAMNOIR collection by B. Moore: fine art photography on view at Gallery Defi in Dallas. Gallery and collector inquiries welcome.">
+<title>B. Moore at Gallery Defi | Dallas Fine Art Photography</title>
+<meta name="description" content="B. Moore's work is on view at Gallery Defi in Dallas. Fine art photography from the GLAMNOIR collection. Gallery and collector inquiries welcome.">
 <link rel="canonical" href="https://bmoore-creative.com/gallery.html">
-<meta property="og:title" content="B. Moore — GLAMNOIR Gallery Art, Dallas">
-<meta property="og:description" content="The GLAMNOIR collection by B. Moore: fine art photography on view at Gallery Defi in Dallas. Gallery and collector inquiries welcome.">
+<meta property="og:title" content="B. Moore at Gallery Defi | Dallas Fine Art Photography">
+<meta property="og:description" content="B. Moore's work is on view at Gallery Defi in Dallas. Fine art photography from the GLAMNOIR collection. Gallery and collector inquiries welcome.">
 <meta property="og:url" content="https://bmoore-creative.com/gallery.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="B. Moore">
@@ -16,8 +16,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="B. Moore — GLAMNOIR Gallery Art, Dallas">
-<meta name="twitter:description" content="The GLAMNOIR collection by B. Moore: fine art photography on view at Gallery Defi in Dallas. Gallery and collector inquiries welcome.">
+<meta name="twitter:title" content="B. Moore at Gallery Defi | Dallas Fine Art Photography">
+<meta name="twitter:description" content="B. Moore's work is on view at Gallery Defi in Dallas. Fine art photography from the GLAMNOIR collection. Gallery and collector inquiries welcome.">
 <meta name="twitter:image" content="https://bmoore-creative.com/img/og/gallery.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -49,13 +49,19 @@
       "email": "mailto:brian@bmoore-creative.com",
       "sameAs": [
         "https://sleepertalent.com",
-        "https://shadowbannedofficial.com"
+        "https://shadowbannedofficial.com",
+        "https://www.gallerydefi.io/pages/artists/b-moore-creative"
       ],
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Sleeper Talent",
-        "url": "https://sleepertalent.com"
-      },
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Sleeper Talent",
+          "url": "https://sleepertalent.com"
+        },
+        {
+          "@id": "https://www.gallerydefi.io/#gallery"
+        }
+      ],
       "worksFor": {
         "@id": "https://bmoore-creative.com/#studio"
       }
@@ -97,8 +103,8 @@
       "@type": "WebPage",
       "@id": "https://bmoore-creative.com/gallery.html#webpage",
       "url": "https://bmoore-creative.com/gallery.html",
-      "name": "B. Moore — GLAMNOIR Gallery Art, Dallas",
-      "description": "The GLAMNOIR collection by B. Moore: fine art photography on view at Gallery Defi in Dallas. Gallery and collector inquiries welcome.",
+      "name": "B. Moore at Gallery Defi | Dallas Fine Art Photography",
+      "description": "B. Moore's work is on view at Gallery Defi in Dallas. Fine art photography from the GLAMNOIR collection. Gallery and collector inquiries welcome.",
       "isPartOf": {
         "@id": "https://bmoore-creative.com/#website"
       },
@@ -137,15 +143,26 @@
         "@id": "https://bmoore-creative.com/#bmoore"
       },
       "mentions": {
-        "@type": "ArtGallery",
-        "name": "Gallery Defi",
-        "url": "https://www.gallerydefi.io/",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Dallas",
-          "addressRegion": "TX",
-          "addressCountry": "US"
-        }
+        "@id": "https://www.gallerydefi.io/#gallery"
+      }
+    },
+    {
+      "@type": "ArtGallery",
+      "@id": "https://www.gallerydefi.io/#gallery",
+      "name": "Gallery Defi",
+      "url": "https://www.gallerydefi.io/",
+      "sameAs": "https://www.gallerydefi.io/pages/artists/b-moore-creative"
+    },
+    {
+      "@type": "ExhibitionEvent",
+      "@id": "https://bmoore-creative.com/gallery.html#exhibition",
+      "name": "GLAMNOIR on view at Gallery Defi",
+      "url": "https://www.gallerydefi.io/pages/artists/b-moore-creative",
+      "about": {
+        "@id": "https://bmoore-creative.com/#bmoore"
+      },
+      "location": {
+        "@id": "https://www.gallerydefi.io/#gallery"
       }
     }
   ]
@@ -166,6 +183,7 @@
 .gal-gap{height:24px;background:#000;}
 .gal-info{background:#fff;color:#111;text-align:center;padding:4px var(--pad) clamp(28px,4vw,40px);}
 .gal-info .lookbook{max-width:36em;margin:0 auto 14px;font-size:14px;line-height:1.75;color:#111;}
+.gal-info .lookbook a{color:#111;border-bottom:1px solid rgba(0,0,0,.55);}
 .gal-info .lookbook:last-child{margin-bottom:0;}
 .gal-info .here-btn{display:inline-block;margin:0 0 0 .4em;padding:11px 22px;vertical-align:middle;border:1px solid #111;background:transparent;color:#111;text-decoration:none;font-family:var(--text);font-stretch:75%;font-size:12px;letter-spacing:.16em;text-transform:uppercase;line-height:1;}
 .gal-info .here-btn:hover{background:rgba(0,0,0,.06);}
@@ -222,7 +240,7 @@
   </section>
 </div>
 <section class="gal-info" id="gal-info">
-  <p class="lookbook" id="blurb">The GLAMNOIR collection is currently on view at Gallery Defi in Dallas. Large-format, concept-driven portraiture presented in painted or glitter gothic frames selected for each piece.</p>
+  <p class="lookbook" id="blurb">The GLAMNOIR collection is currently on view at <a href="https://www.gallerydefi.io/pages/artists/b-moore-creative" target="_blank" rel="noopener noreferrer">Gallery Defi</a> in Dallas. Large-format, concept-driven portraiture presented in painted or glitter gothic frames selected for each piece.</p>
   <p class="lookbook" id="inquiry">Gallery and collector inquiries <a class="here-btn" href="contact.html">CLICK HERE</a></p>
   <p class="rep">B. Moore is represented by <a href="https://sleepertalent.com" target="_blank" rel="noopener noreferrer">Sleeper Talent</a>.</p>
 </section>
