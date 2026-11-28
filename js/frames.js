@@ -1,11 +1,11 @@
 var FRAMES = [
-  { img:"img/frames/f05-transaction-black.jpg", thumb:"img/frames/thumb/f05-transaction-black.jpg", title:"Transaction", alt:"Transaction, nude torso photograph in an ornate black frame, shown on white." },
-  { img:"img/frames/f06-femme-fatale.jpg", thumb:"img/frames/thumb/f06-femme-fatale.jpg", title:"Femme Fatale", alt:"Femme Fatale in a black glitter frame with red paint down one side, shown on white." },
-  { img:"img/frames/f01-flower-gold.jpg", thumb:"img/frames/thumb/f01-flower-gold.jpg", title:"Flower", alt:"Flower framed, shown on white." },
-  { img:"img/frames/f02-up-in-smoke-red.jpg", thumb:"img/frames/thumb/f02-up-in-smoke-red.jpg", title:"Up in Smoke", alt:"Up in Smoke framed, shown on white." },
-  { img:"img/frames/f03-hospitality-silver.jpg", thumb:"img/frames/thumb/f03-hospitality-silver.jpg", title:"Hospitality", alt:"Hospitality framed, shown on white." },
-  { img:"img/frames/f08-ski-mask-neon.jpg", thumb:"img/frames/thumb/f08-ski-mask-neon.jpg", title:"Ski Mask", alt:"Ski Mask framed, shown on white." },
-  { img:"img/frames/f09-up-in-smoke-neon.jpg", thumb:"img/frames/thumb/f09-up-in-smoke-neon.jpg", title:"Up in Smoke", alt:"Up in Smoke framed, shown on white." }
+  { img:"img/frames/f05-transaction-black.jpg", thumb:"img/frames/thumb/f05-transaction-black.jpg", title:"Transaction", alt:"Transaction, a black-and-white photograph of a nude torso in an ornate black gothic frame." },
+  { img:"img/frames/f06-femme-fatale.jpg", thumb:"img/frames/thumb/f06-femme-fatale.jpg", title:"Femme Fatale", alt:"Femme Fatale, a black-and-white portrait of a woman with long blonde hair and dark lipstick, one hand in her hair, in a black glitter frame with red paint dripping down one side." },
+  { img:"img/frames/f01-flower-gold.jpg", thumb:"img/frames/thumb/f01-flower-gold.jpg", title:"Flower", alt:"Flower, a woman among deep red roses holding a rose to her lips, in an ornate gold frame." },
+  { img:"img/frames/f02-up-in-smoke-red.jpg", thumb:"img/frames/thumb/f02-up-in-smoke-red.jpg", title:"Up in Smoke", alt:"Up in Smoke, a black-and-white close-up of a woman with dark lipstick and smoke rising past her face, in a bright red ornate frame." },
+  { img:"img/frames/f03-hospitality-silver.jpg", thumb:"img/frames/thumb/f03-hospitality-silver.jpg", title:"Hospitality", alt:"Hospitality, a jeweled hand pinching white powder from a gold urn against a pink background, in a silver glitter frame." },
+  { img:"img/frames/f08-ski-mask-neon.jpg", thumb:"img/frames/thumb/f08-ski-mask-neon.jpg", title:"Ski Mask", alt:"Ski Mask, a woman in a black mask and pearls behind red neon letters reading One Way or Another, in an ornate black frame." },
+  { img:"img/frames/f09-up-in-smoke-neon.jpg", thumb:"img/frames/thumb/f09-up-in-smoke-neon.jpg", title:"Up in Smoke", alt:"Up in Smoke, a black-and-white close-up of a woman with smoke rising past her face, overlaid with a pink neon triangle, in a slim black frame." }
 ];
 
 (function(){
