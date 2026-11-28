@@ -110,7 +110,7 @@ img{max-width:100%;}
   border-top:1px solid #1d1d1d;
 }
 .site-foot .brand-name{font-size:18px;}
-.foot-mail{font-family:var(--text);font-stretch:75%;font-size:14px;letter-spacing:.06em;margin:0;}
+.foot-mail{font-family:var(--text);font-stretch:75%;font-size:14px;letter-spacing:.06em;margin:0;display:flex;flex-wrap:wrap;justify-content:flex-end;column-gap:18px;row-gap:8px;}
 .foot-mail a{border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:2px;}
 .foot-meta{flex-basis:100%;margin:6px 0 0;font-family:var(--text);font-stretch:75%;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#8a8a8a;}
 
