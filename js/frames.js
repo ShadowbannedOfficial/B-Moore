@@ -1,5 +1,5 @@
 var FRAMES = [
-  { img:"img/frames/f05-transaction-black.jpg", thumb:"img/frames/thumb/f05-transaction-black.jpg", title:"Transaction", alt:"Transaction, a black-and-white photograph of a nude torso in an ornate black gothic frame." },
+  { img:"img/frames/f05-transaction-black.jpg", thumb:"img/frames/thumb/f05-transaction-black.jpg", title:"Transaction", alt:"Transaction, a black-and-white photograph of a nude torso in an ornate black gothic frame, from the GLAMNOIR collection." },
   { img:"img/frames/f14-addiction-silver.jpg?v=20261129", thumb:"img/frames/thumb/f14-addiction-silver.jpg?v=20261129", title:"Addiction", alt:"Addiction, a jeweled hand pinching white powder from a gold urn against a pink background, in a silver glitter frame." },
   { img:"img/frames/f12-hard-pill-to-swallow-black.jpg?v=20261129", thumb:"img/frames/thumb/f12-hard-pill-to-swallow-black.jpg?v=20261129", title:"Hard Pill to Swallow", alt:"Hard Pill to Swallow, a close-up of red lips and white teeth biting a stamped white pill, in an ornate black glitter frame." },
   { img:"img/frames/f13-crucified-black.jpg?v=20261129b", thumb:"img/frames/thumb/f13-crucified-black.jpg?v=20261129b", title:"Crucified", alt:"Crucified, a woman's face revealed by a cross-shaped beam of light in darkness, in an ornate black glitter frame." },
