@@ -189,8 +189,11 @@
   text-transform:uppercase;text-decoration:none;}
 .sb-shop:hover{background:rgba(255,255,255,.08);}
 .gn-drop{margin:clamp(28px,4vw,40px) auto 0;text-align:center;
-  font-size:13px;line-height:1.7;font-weight:400;letter-spacing:.04em;
-  color:rgba(255,255,255,.58);}
+  font-family:var(--text);font-stretch:75%;font-size:11px;font-weight:400;
+  letter-spacing:.14em;text-transform:uppercase;line-height:1.45;
+  color:rgba(255,255,255,.55);}
+.gn-drop span{display:block;padding-left:.14em;}
+.gn-drop span + span{margin-top:5px;}
 @media (max-width:980px){
   .look-grid.pairs{grid-template-columns:repeat(2,1fr);}
 }
@@ -293,7 +296,7 @@
         <figcaption>Addiction, white</figcaption>
       </figure>
       </div>
-      <p class="gn-drop">Second drop S/S 2027.</p>
+      <p class="gn-drop"><span>Second drop</span><span>S/S 2027</span></p>
     </div>
   </section>
 </main>
