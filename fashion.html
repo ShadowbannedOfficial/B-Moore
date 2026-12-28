@@ -161,13 +161,31 @@
 .look-grid.pairs{grid-template-columns:repeat(4,1fr);}
 .shirt-swap{position:relative;display:block;width:100%;aspect-ratio:1/1;padding:0;border:0;background:#080808;cursor:pointer;color:inherit;}
 .look-grid.shop .shirt-swap img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:center;background:transparent;}
-.shirt-swap .is-back{opacity:0;}
+.shirt-swap .is-front{z-index:0;}
+.shirt-swap .is-back{z-index:1;opacity:0;transition:opacity .25s ease;}
+.shirt-swap .sold-out{
+  position:absolute;inset:0;z-index:2;
+  display:flex;align-items:center;justify-content:center;
+  margin:0;padding:0 0 0 .18em;
+  pointer-events:none;
+  opacity:0;
+  transition:opacity .25s ease;
+  background:rgba(0,0,0,.52);
+  color:rgba(255,255,255,.94);
+  font-family:var(--text);font-stretch:75%;font-weight:400;
+  font-size:clamp(11px,1.15vw,13px);letter-spacing:.18em;
+  text-transform:uppercase;text-align:center;line-height:1;
+}
 .shirt-swap:hover .is-back,
 .shirt-swap.show-back .is-back,
-.shirt-swap:focus-visible .is-back{opacity:1;}
+.shirt-swap:focus-visible .is-back,
+.shirt-swap:hover .sold-out,
+.shirt-swap.show-back .sold-out,
+.shirt-swap:focus-visible .sold-out{opacity:1;}
 .shirt-swap:focus-visible{outline:1px solid #fff;outline-offset:3px;}
 @media (hover:none){
-  .shirt-swap:hover:not(.show-back):not(:focus-visible) .is-back{opacity:0;}
+  .shirt-swap:hover:not(.show-back):not(:focus-visible) .is-back,
+  .shirt-swap:hover:not(.show-back):not(:focus-visible) .sold-out{opacity:0;}
 }
 .look-grid{display:grid;gap:12px;margin:0;}
 .look-grid.three{grid-template-columns:repeat(3,1fr);}
@@ -271,6 +289,7 @@
         <button class="shirt-swap" type="button" data-name="Up in Smoke, black" aria-pressed="false">
           <img class="is-front" src="img/fashion/glamnoir/product/glamnoir-up-in-smoke-black-front.jpg" alt="Up in Smoke, black, front" loading="lazy" decoding="async">
           <img class="is-back" src="img/fashion/glamnoir/product/glamnoir-up-in-smoke-black-back.jpg" alt="Up in Smoke, black, back" loading="lazy" decoding="async">
+          <span class="sold-out">Sold Out</span>
         </button>
         <figcaption>Up in Smoke, black</figcaption>
       </figure>
@@ -278,6 +297,7 @@
         <button class="shirt-swap" type="button" data-name="Hard Pill to Swallow, black" aria-pressed="false">
           <img class="is-front" src="img/fashion/glamnoir/product/glamnoir-hard-pill-to-swallow-black-front.jpg" alt="Hard Pill to Swallow, black, front" loading="lazy" decoding="async">
           <img class="is-back" src="img/fashion/glamnoir/product/glamnoir-hard-pill-to-swallow-black-back.jpg" alt="Hard Pill to Swallow, black, back" loading="lazy" decoding="async">
+          <span class="sold-out">Sold Out</span>
         </button>
         <figcaption>Hard Pill to Swallow, black</figcaption>
       </figure>
@@ -285,6 +305,7 @@
         <button class="shirt-swap" type="button" data-name="Up in Smoke, white" aria-pressed="false">
           <img class="is-front" src="img/fashion/glamnoir/product/glamnoir-up-in-smoke-white-front.jpg" alt="Up in Smoke, white, front" loading="lazy" decoding="async">
           <img class="is-back" src="img/fashion/glamnoir/product/glamnoir-up-in-smoke-white-back.jpg" alt="Up in Smoke, white, back" loading="lazy" decoding="async">
+          <span class="sold-out">Sold Out</span>
         </button>
         <figcaption>Up in Smoke, white</figcaption>
       </figure>
@@ -292,6 +313,7 @@
         <button class="shirt-swap" type="button" data-name="Addiction, white" aria-pressed="false">
           <img class="is-front" src="img/fashion/glamnoir/product/glamnoir-addiction-white-front.jpg" alt="Addiction, white, front" loading="lazy" decoding="async">
           <img class="is-back" src="img/fashion/glamnoir/product/glamnoir-addiction-white-back.jpg" alt="Addiction, white, back" loading="lazy" decoding="async">
+          <span class="sold-out">Sold Out</span>
         </button>
         <figcaption>Addiction, white</figcaption>
       </figure>
